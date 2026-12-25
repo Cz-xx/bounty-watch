@@ -1,0 +1,18 @@
+{
+  "targets": [
+    {
+      "name": "USD/CNY 汇率 (frankfurter 公开 API)",
+      "url": "https://api.frankfurter.app/latest?from=USD&to=CNY",
+      "regex": "\"CNY\"\\s*:\\s*([0-9.]+)",
+      "unit": " CNY",
+      "alert_change_pct": 0.5
+    },
+    {
+      "name": "promotedby.ai 首个活动剩余预算 (cents)",
+      "url": "https://promotedby.ai/api/v1/opportunities",
+      "regex": "\"remaining_cents\"\\s*:\\s*([0-9]+)",
+      "unit": " cents",
+      "alert_change_pct": 0
+    }
+  ]
+}

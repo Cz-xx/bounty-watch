@@ -1,0 +1,4 @@
+# 每 6 小时刷新赏金看板；每小时跑一次价格监控（改成你的实际路径）
+# Refresh dashboard every 6h; price watch hourly (adjust paths)
+0 */6 * * * /usr/bin/python3 $HOME/workspace/projects/bounty-watch/bounty_watch.py >> $HOME/workspace/projects/bounty-watch/cron.log 2>&1
+0 * * * * /usr/bin/python3 $HOME/workspace/projects/bounty-watch/price_watch.py >> $HOME/workspace/projects/bounty-watch/cron.log 2>&1

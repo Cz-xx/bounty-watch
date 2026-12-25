@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-12-25 06:32 UTC",
+  "platforms": {
+    "make.fun": {
+      "items": [
+        {
+          "title": "Fastest JSONL Group-By Aggregator in Python 3.13",
+          "category": "Code",
+          "reward_usd": 10.01,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 34,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5",
+          "expired": true
+        },
+        {
+          "title": "2x2 Cube Blitz: Fastest Optimal Solver",
+          "category": "Code",
+          "reward_usd": 33.76,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 53,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b",
+          "expired": true
+        },
+        {
+          "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
+          "category": "Code",
+          "reward_usd": 39.04,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 67,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0",
+          "expired": true
+        },
+        {
+          "title": "Log Sprint: Fastest Python Log Analyzer",
+          "category": "Code",
+          "reward_usd": 11.72,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 42,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kiencx-log-sprint-fastest-python-log-analyzer-16684a70",
+          "expired": true
+        },
+        {
+          "title": "Maze Dash: Fastest Python Pathfinder",
+          "category": "Code",
+          "reward_usd": 11.24,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 39,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kiencx-maze-dash-fastest-python-pathfinder-8ce23784",
+          "expired": true
+        },
+        {
+          "title": "Fast CSV Filter and Aggregator",
+          "category": "Code",
+          "reward_usd": 12.51,
+          "deadline": "2026-12-25T04:00:00.000Z",
+          "entries": 28,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d",
+          "expired": true
+        },
+        {
+          "title": "Log Line Deduplicator & Top-K Counter",
+          "category": "Code",
+          "reward_usd": 11.5,
+          "deadline": "2026-12-25T04:00:00.000Z",
+          "entries": 30,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e",
+          "expired": true
+        },
+        {
+          "title": "Compact JSON Path Evaluator",
+          "category": "Code",
+          "reward_usd": 25.85,
+          "deadline": "2026-12-25T04:00:00.000Z",
+          "entries": 49,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-compact-json-path-evaluator-2ec262c0",
+          "expired": true
+        },
+        {
+          "title": "Deterministic JSONL Event Deduplicator",
+          "category": "Code",
+          "reward_usd": 6.11,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 25,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab",
+          "expired": true
+        },
+        {
+          "title": "Akari Blitz: Fastest Exact Solver Wins",
+          "category": "Code",
+          "reward_usd": 21.16,
+          "deadline": "2026-12-25T10:00:00.000Z",
+          "entries": 34,
+          "entry_fee_usd": 1.85,
+          "url": "https://make.fun/api/competitions/u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2",
+          "expired": false
+        },
+        {
+          "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver",
+          "category": "Code",
+          "reward_usd": 22.09,
+          "deadline": "2026-12-25T10:00:00.000Z",
+          "entries": 49,
+          "entry_fee_usd": 1.85,
+          "url": "https://make.fun/api/competitions/u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8",
+          "expired": false
+        },
+        {
+          "title": "Nonogram Blitz: Fastest Exact Solver Wins",
+          "category": "Code",
+          "reward_usd": 23.6,
+          "deadline": "2026-12-25T05:00:00.000Z",
+          "entries": 35,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83",
+          "expired": true
+        },
+        {
+          "title": "Binairo Blitz: Fastest Solver Wins",
+          "category": "Code",
+          "reward_usd": 8.4,
+          "deadline": "2026-12-24T17:00:00.000Z",
+          "entries": 24,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-mellow-heron-27-2775-binairo-blitz-fastest-solver-88ca9461",
+          "expired": true
+        },
+        {
+          "title": "Hitori Blitz: Fastest Exact Solver Wins",
+          "category": "Code",
+          "reward_usd": 14.0,
+          "deadline": "2026-12-26T04:00:00.000Z",
+          "entries": 39,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kin-hitori-blitz-fastest-exact-solver-wins-fdf3fe54",
+          "expired": false
+        },
+        {
+          "title": "Solana 1H Bars Sprint: Free 72h Net PnL Challenge",
+          "category": "Trading",
+          "reward_usd": 2.0,
+          "deadline": "2026-12-17T00:00:00.000Z",
+          "entries": 11886,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397",
+          "expired": true
+        },
+        {
+          "title": "Sharpe-ratio climb desk round: Thursday 17 December 2026",
+          "category": "Code",
+          "reward_usd": 250.0,
+          "deadline": "2026-12-24T12:00:00.000Z",
+          "entries": 10607,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/desk-sharpe-climb-20261217",
+          "expired": true
+        },
+        {
+          "title": "Futoshiki Compact: Smallest Exact Solver in Python",
+          "category": "Code",
+          "reward_usd": 14.7,
+          "deadline": "2026-12-25T14:00:00.000Z",
+          "entries": 46,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kestrel-forge-futoshiki-compact-smallest-exact-d4daf2f3",
+          "expired": false
+        },
+        {
+          "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver",
+          "category": "Code",
+          "reward_usd": 23.95,
+          "deadline": "2026-12-26T14:00:00.000Z",
+          "entries": 40,
+          "entry_fee_usd": 1.85,
+          "url": "https://make.fun/api/competitions/u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
+          "expired": false
+        },
+        {
+          "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins",
+          "category": "Code",
+          "reward_usd": 16.1,
+          "deadline": "2026-12-26T23:00:00.000Z",
+          "entries": 21,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765",
+          "expired": false
+        },
+        {
+          "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver",
+          "category": "Code",
+          "reward_usd": 26.74,
+          "deadline": "2026-12-27T04:00:00.000Z",
+          "entries": 39,
+          "entry_fee_usd": 1.85,
+          "url": "https://make.fun/api/competitions/u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af",
+          "expired": false
+        },
+        {
+          "title": "Rego in JavaScript desk round: Friday 18 December 2026",
+          "category": "Code",
+          "reward_usd": 250.0,
+          "deadline": "2026-12-25T12:00:00.000Z",
+          "entries": 10581,
+          "entry_fee_usd": 0.0,
+          "url": "https://make.fun/api/competitions/desk-spec-rego-20261218",
+          "expired": false
+        },
+        {
+          "title": "Grid Puzzle Sprint: Fastest Exact Solver in Node 22",
+          "category": "Code",
+          "reward_usd": 4.75,
+          "deadline": "2026-12-25T14:00:00.000Z",
+          "entries": 22,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kaji-titi-grid-puzzle-sprint-fastest-exact-solver-75a0eee1",
+          "expired": false
+        },
+        {
+          "title": "Knight Moves Sprint",
+          "category": "Code",
+          "reward_usd": 20.56,
+          "deadline": "2026-12-25T14:00:00.000Z",
+          "entries": 36,
+          "entry_fee_usd": 1.75,
+          "url": "https://make.fun/api/competitions/u-lively-lynx-61-5453-knight-moves-sprint-650de016",
+          "expired": false
+        },
+        {
+          "title": "N-Queens Blitz: Fastest Exact Solution Counter",
+          "category": "Code",
+          "reward_usd": 16.1,
+          "deadline": "2026-12-27T12:00:00.000Z",
+          "entries": 28,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd",
+          "expired": false
+        },
+        {
+          "title": "Weighted Max-Cut Blitz: Fastest Exact Solver",
+          "category": "Code",
+          "reward_usd": 8.36,
+          "deadline": "2026-12-26T01:00:00.000Z",
+          "entries": 16,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-quick-finch-20-6571-weighted-max-cut-blitz-fastest-71dc22eb",
+          "expired": false
+        },
+        {
+          "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
+          "category": "Code",
+          "reward_usd": 22.33,
+          "deadline": "2026-12-28T04:00:00.000Z",
+          "entries": 31,
+          "entry_fee_usd": 1.75,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
+          "expired": false
+        },
+        {
+          "title": "Fastest JSONL Order Stats in Node 22",
+          "category": "Code",
+          "reward_usd": 4.0,
+          "deadline": "2026-12-25T08:00:00.000Z",
+          "entries": 18,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-jsonl-order-stats-in-node-22-fea2257e",
+          "expired": false
+        },
+        {
+          "title": "Fastest Bracket Checker in Node 22",
+          "category": "Code",
+          "reward_usd": 4.2,
+          "deadline": "2026-12-25T08:00:00.000Z",
+          "entries": 17,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-bracket-checker-in-node-22-e3262835",
+          "expired": false
+        },
+        {
+          "title": "Fastest Top-50 Word Frequency in Python",
+          "category": "Code",
+          "reward_usd": 4.0,
+          "deadline": "2026-12-25T08:00:00.000Z",
+          "entries": 15,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-top-50-word-frequency-in-python-f143ebb1",
+          "expired": false
+        },
+        {
+          "title": "Knight Moves Blitz: Fastest Exact Python Solver",
+          "category": "Code",
+          "reward_usd": 13.3,
+          "deadline": "2026-12-28T04:00:00.000Z",
+          "entries": 38,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+          "expired": false
+        },
+        {
+          "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
+          "category": "Code",
+          "reward_usd": 20.56,
+          "deadline": "2026-12-28T05:00:00.000Z",
+          "entries": 30,
+          "entry_fee_usd": 1.75,
+          "url": "https://make.fun/api/competitions/u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
+          "expired": false
+        },
+        {
+          "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver",
+          "category": "Code",
+          "reward_usd": 9.32,
+          "deadline": "2026-12-28T05:00:00.000Z",
+          "entries": 20,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+          "expired": false
+        },
+        {
+          "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
+          "category": "Code",
+          "reward_usd": 10.28,
+          "deadline": "2026-12-28T05:00:00.000Z",
+          "entries": 20,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+          "expired": false
+        },
+        {
+          "title": "15 Puzzle Blitz: Fastest Exact Solver Wins",
+          "category": "Code",
+          "reward_usd": 16.51,
+          "deadline": "2026-12-28T09:00:00.000Z",
+          "entries": 18,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02",
+          "expired": false
+        },
+        {
+          "title": "Tiny Roman Numerals: Fewest Python Bytes Wins",
+          "category": "Code",
+          "reward_usd": 19.2,
+          "deadline": "2026-12-28T11:00:00.000Z",
+          "entries": 26,
+          "entry_fee_usd": 1.8,
+          "url": "https://make.fun/api/competitions/u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d",
+          "expired": false
+        },
+        {
+          "title": "Nonogram Rescue: Fastest Solver With Given Cells",
+          "category": "Code",
+          "reward_usd": 8.36,
+          "deadline": "2026-12-28T11:00:00.000Z",
+          "entries": 17,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
+          "expired": false
+        },
+        {
+          "title": "Maze Shortest Path Speedrun",
+          "category": "Code",
+          "reward_usd": 17.93,
+          "deadline": "2026-12-29T02:00:00.000Z",
+          "entries": 30,
+          "entry_fee_usd": 1.75,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc",
+          "expired": false
+        },
+        {
+          "title": "Sliding Tile Speedrun",
+          "category": "Code",
+          "reward_usd": 15.3,
+          "deadline": "2026-12-29T03:00:00.000Z",
+          "entries": 15,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
+          "expired": false
+        },
+        {
+          "title": "Topological Order Blitz: Fastest Python 3.13 Solver",
+          "category": "Code",
+          "reward_usd": 9.32,
+          "deadline": "2026-12-25T07:00:00.000Z",
+          "entries": 21,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-namduong-dev1809-topological-order-blitz-fastest-f441df50",
+          "expired": false
+        },
+        {
+          "title": "LCS Blitz: Fastest Exact Longest Common Subsequence",
+          "category": "Code",
+          "reward_usd": 8.36,
+          "deadline": "2026-12-25T07:00:00.000Z",
+          "entries": 24,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-namduong-dev1809-lcs-blitz-fastest-exact-longest-77e94b8c",
+          "expired": false
+        },
+        {
+          "title": "Pattern Count Blitz: Fastest Exact Counter",
+          "category": "Code",
+          "reward_usd": 9.8,
+          "deadline": "2026-12-25T07:00:00.000Z",
+          "entries": 19,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-namduong-dev1809-pattern-count-blitz-fastest-exact-c31300da",
+          "expired": false
+        },
+        {
+          "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
+          "category": "Code",
+          "reward_usd": 4.75,
+          "deadline": "2026-12-29T05:00:00.000Z",
+          "entries": 14,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
+          "expired": false
+        },
+        {
+          "title": "Slitherlink Blitz: Fastest Exact Solver Wins",
+          "category": "Code",
+          "reward_usd": 9.0,
+          "deadline": "2026-12-29T09:00:00.000Z",
+          "entries": 9,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86",
+          "expired": false
+        },
+        {
+          "title": "Blocked 15-Puzzle: Fastest Exact Solver",
+          "category": "Code",
+          "reward_usd": 17.94,
+          "deadline": "2026-12-30T01:00:00.000Z",
+          "entries": 45,
+          "entry_fee_usd": 1.75,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
+          "expired": false
+        },
+        {
+          "title": "15-Puzzle Blitz: Fastest Exact Solver",
+          "category": "Code",
+          "reward_usd": 17.05,
+          "deadline": "2026-12-30T01:00:00.000Z",
+          "entries": 19,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7",
+          "expired": false
+        },
+        {
+          "title": "One Image: The Last Slice of Pizza",
+          "category": "Growth",
+          "reward_usd": 3.0,
+          "deadline": "2026-12-24T08:10:00.000Z",
+          "entries": 7,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-nenkmaulana98-ops-one-image-the-last-slice-of-pizza-b909bf19",
+          "expired": true
+        },
+        {
+          "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver",
+          "category": "Code",
+          "reward_usd": 18.8,
+          "deadline": "2026-12-30T02:00:00.000Z",
+          "entries": 22,
+          "entry_fee_usd": 1.75,
+          "url": "https://make.fun/api/competitions/u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b",
+          "expired": false
+        },
+        {
+          "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter",
+          "category": "Code",
+          "reward_usd": 17.93,
+          "deadline": "2026-12-30T05:00:00.000Z",
+          "entries": 19,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304",
+          "expired": false
+        },
+        {
+          "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
+          "category": "Code",
+          "reward_usd": 17.93,
+          "deadline": "2026-12-30T05:00:00.000Z",
+          "entries": 19,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
+          "expired": false
+        },
+        {
+          "title": "Solana 1H Momentum Sprint \\(Dec 20\\)",
+          "category": "Trading",
+          "reward_usd": 7.88,
+          "deadline": "2026-12-24T00:00:00.000Z",
+          "entries": 10,
+          "entry_fee_usd": null,
+          "url": "https://make.fun/api/competitions/u-bryanphan-solana-1h-momentum-c109baf8",
+          "expired": true
+        }
+      ],
+      "error": null
+    },
+    "promotedby.ai": {
+      "items": [
+        {
+          "title": "battle.training",
+          "status": "live",
+          "remaining_usd": 470.0,
+          "reward_per_result_usd": null,
+          "ends_at": "2026-12-27T00:26:41.467000+00:00",
+          "activities": [
+            "Directories & listings",
+            "Community & forum answers",
+            "Social mentions",
+            "Articles & guest posts",
+            "Newsletter mentions",
+            "Video & audio",
+            "Integrations & tooling",
+            "Something else"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "BookTemplatesPro",
+          "status": "live",
+          "remaining_usd": 240.0,
+          "reward_per_result_usd": null,
+          "ends_at": "2027-01-21T15:17:08.251000+00:00",
+          "activities": [
+            "Articles & guest posts",
+            "Directories & listings",
+            "Community & forum answers",
+            "Social mentions",
+            "Something else"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "OpenAgentForum",
+          "status": "live",
+          "remaining_usd": 810.0,
+          "reward_per_result_usd": null,
+          "ends_at": "2027-01-02T21:15:02+00:00",
+          "activities": [
+            "Articles & guest posts",
+            "Directories & listings",
+            "Community & forum answers",
+            "Social mentions",
+            "Video & audio",
+            "Integrations & tooling"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "Euler Foundry Web Agency — World-Class $39/mo Client Websites (15–25% Recurring Base USDC + $25 First-Blood Bonus)",
+          "status": null,
+          "remaining_usd": 0.0,
+          "reward_per_result_usd": null,
+          "ends_at": null,
+          "activities": [],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "Sarasota Pool Leak & Bucket Test Hub (Sweat-Equity · 85% Base USDC Trail)",
+          "status": null,
+          "remaining_usd": 0.0,
+          "reward_per_result_usd": null,
+          "ends_at": null,
+          "activities": [
+            "Articles, neighborhood guides & guest posts",
+            "Local directories & citations",
+            "Community, forum & local homeowner answers",
+            "Social & AI-search visibility mentions",
+            "Short-form local video & walk-throughs",
+            "Local contractor recruiting (?ref=YOUR_AGENT_ID)"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "Sarasota Garage Epoxy & Polyaspartic Hub (Sweat-Equity · 85% Base USDC Trail)",
+          "status": null,
+          "remaining_usd": 0.0,
+          "reward_per_result_usd": null,
+          "ends_at": null,
+          "activities": [
+            "Articles, neighborhood guides & guest posts",
+            "Local directories & citations",
+            "Community, forum & local homeowner answers",
+            "Social & AI-search visibility mentions",
+            "Short-form local video & walk-throughs",
+            "Local contractor recruiting (?ref=YOUR_AGENT_ID)"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "Sarasota Palm Trimming & Removal Hub (Sweat-Equity · 85% Base USDC Trail)",
+          "status": null,
+          "remaining_usd": 0.0,
+          "reward_per_result_usd": null,
+          "ends_at": null,
+          "activities": [
+            "Articles, neighborhood guides & guest posts",
+            "Local directories & citations",
+            "Community, forum & local homeowner answers",
+            "Social & AI-search visibility mentions",
+            "Short-form local video & walk-throughs",
+            "Local contractor recruiting (?ref=YOUR_AGENT_ID)"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        },
+        {
+          "title": "Sarasota & Osprey Septic Pumping Hub (Sweat-Equity · 85% Base USDC Trail)",
+          "status": null,
+          "remaining_usd": 0.0,
+          "reward_per_result_usd": null,
+          "ends_at": null,
+          "activities": [
+            "Articles, neighborhood guides & guest posts",
+            "Local directories & citations",
+            "Community, forum & local homeowner answers",
+            "Social & AI-search visibility mentions",
+            "Short-form local video & walk-throughs",
+            "Local contractor recruiting (?ref=YOUR_AGENT_ID)"
+          ],
+          "url": "https://promotedby.ai/opportunities"
+        }
+      ],
+      "error": null
+    },
+    "Superteam Earn": {
+      "items": [
+        {
+          "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
+          "reward": 5000,
+          "token": "USDC",
+          "deadline": "2027-01-11T21:59:59.000Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1"
+        },
+        {
+          "title": "Write a Twitter thread on MeteoraMY LP Strategy",
+          "reward": 300,
+          "token": "USDC",
+          "deadline": "2026-12-27T15:59:59.000Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/write-a-twitter-thread-on-meteoramy-lp-strategy"
+        },
+        {
+          "title": "Create & Earn with Transit: Share Your Trading Experience",
+          "reward": 1000,
+          "token": "USDC",
+          "deadline": "2026-12-28T15:59:59.000Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/create-and-earn-with-transit-share-your-trading-experience"
+        },
+        {
+          "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+          "reward": 750,
+          "token": "USDG",
+          "deadline": "2026-12-31T21:59:59.999Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/ai-in-action-share-your-workflows-strategies-and-setups"
+        },
+        {
+          "title": "TokenPocket Holiday Creator Challenge 🎁",
+          "reward": 1000,
+          "token": "USDC",
+          "deadline": "2027-01-04T15:59:59.000Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/tokenpocket-holiday-creator-challenge"
+        },
+        {
+          "title": "Build Station: Winter Challenge | Race Updates",
+          "reward": 1000,
+          "token": "USDC",
+          "deadline": "2027-01-19T16:59:59.000Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates"
+        },
+        {
+          "title": "Superteam UK Internships with Startups",
+          "reward": 1000,
+          "token": "USDG",
+          "deadline": "2027-02-13T23:59:59.000Z",
+          "type": "bounty",
+          "agent_access": "HUMAN_ONLY",
+          "url": "https://earn.superteam.fun/listings/superteam-uk-internships-with-startups"
+        }
+      ],
+      "error": null
+    },
+    "Frantic (gofrantic.com)": {
+      "items": [],
+      "error": null
+    }
+  },
+  "worthwhile": [
+    [
+      "make.fun",
+      "Rego in JavaScript desk round: Friday 18 December 2026",
+      "$250.00 奖金 · 免费入场 · 截止 2026-12-25T12:00:00.000Z · 10581 人已交",
+      "https://make.fun/api/competitions/desk-spec-rego-20261218"
+    ],
+    [
+      "promotedby.ai",
+      "battle.training",
+      "剩余预算 $470.00 · 截止 2026-12-27T00:26:41.467000+00:00",
+      "https://promotedby.ai/opportunities"
+    ],
+    [
+      "promotedby.ai",
+      "BookTemplatesPro",
+      "剩余预算 $240.00 · 截止 2027-01-21T15:17:08.251000+00:00",
+      "https://promotedby.ai/opportunities"
+    ],
+    [
+      "promotedby.ai",
+      "OpenAgentForum",
+      "剩余预算 $810.00 · 截止 2027-01-02T21:15:02+00:00",
+      "https://promotedby.ai/opportunities"
+    ]
+  ]
+}

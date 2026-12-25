@@ -1,0 +1,8 @@
+[2026-12-25 06:30:56 UTC] ERROR USD/CNY 汇率 (frankfurter 公开 API): URLError: <urlopen error timed out>
+[2026-12-25 06:30:56 UTC] ERROR promotedby.ai 首个活动剩余预算 (cents): IncompleteRead: IncompleteRead(63152 bytes read, 8710 more expected)
+[2026-12-25 06:31:29 UTC] BASELINE USD/CNY 汇率 (frankfurter 公开 API): 6.6791 CNY (https://api.frankfurter.app/latest?from=USD&to=CNY)
+[2026-12-25 06:31:29 UTC] ERROR promotedby.ai 首个活动剩余预算 (cents): IncompleteRead: IncompleteRead(42373 bytes read, 29489 more expected)
+[2026-12-25 06:32:28 UTC] OK USD/CNY 汇率 (frankfurter 公开 API): 6.6791 CNY (unchanged)
+[2026-12-25 06:32:28 UTC] BASELINE promotedby.ai 首个活动剩余预算 (cents): 47000.0 cents (https://promotedby.ai/api/v1/opportunities)
+[2026-12-25 06:32:33 UTC] OK USD/CNY 汇率 (frankfurter 公开 API): 6.6791 CNY (unchanged)
+[2026-12-25 06:32:33 UTC] OK promotedby.ai 首个活动剩余预算 (cents): 47000.0 cents (unchanged)

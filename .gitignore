@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+price_state.json
+price_watch.log
